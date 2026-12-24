@@ -2,3 +2,5 @@
 .wrangler/
 # Screenshots of the client's Figma file, kept local.
 design-ref/
+# Final screenshots of the live page, kept local.
+screenshots/
