@@ -102,7 +102,7 @@ img, svg { display: block; }
 .hero__title { font: 400 30px/1.2 var(--heading); letter-spacing: .05em; text-transform: uppercase; }
 .mask { display: block; overflow: hidden; padding-bottom: .12em; margin-bottom: -.12em; }
 .mask > span { display: block; }
-.hero__text { width: 290px; max-width: 100%; margin: 30px 0 34px; }
+.hero__text { text-wrap: balance; width: 290px; max-width: 100%; margin: 30px 0 34px; }
 .explore { display: inline-block; font: 400 14px/1.2 var(--nav); letter-spacing: .3em; text-transform: uppercase; }
 
 .arrow { position: absolute; top: 50%; z-index: 5; width: 40px; height: 40px; margin-top: -20px; color: var(--gold); border-radius: 50%; transition: background-color .5s var(--ease), color .5s var(--ease); }
@@ -216,6 +216,12 @@ img, svg { display: block; }
   .menu { height: 100vh; height: 100svh; min-height: 0; overflow-y: auto; }
   .menu__inner { position: static; gap: 32px; padding-top: 90px; }
 }
+/* Hero on its own, with the menu, intro and footer hidden in the HTML. */
+.hero-only { background: var(--slate); }
+.hero-only .hero { height: 100vh; height: 100dvh; }
+.hero-only .pause { right: calc(var(--gutter) - 19px); bottom: 57px; }
+@media (max-width: 760px) { .hero-only .pause { bottom: 44px; } }
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition-duration: .01s !important; transition-delay: 0s !important; }
