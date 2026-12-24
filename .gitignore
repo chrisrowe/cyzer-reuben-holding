@@ -1,0 +1,4 @@
+.DS_Store
+.wrangler/
+# Screenshots of the client's Figma file, kept local.
+design-ref/

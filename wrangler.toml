@@ -1,0 +1,4 @@
+# Settings for the Cloudflare Pages project. Publish with ./deploy.sh.
+name = "cyzer-reuben-holding"
+pages_build_output_dir = "site"
+compatibility_date = "2026-03-01"
